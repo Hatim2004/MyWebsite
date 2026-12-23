@@ -50,7 +50,7 @@ export default function Page() {
       <img className="avatar" src="/profile.jpg" alt={s.name} />
       <h1>{s.name}</h1>
       <p>{s.intro}</p>
-      <p className="links"><a href="https://huggingface.co/Hatim2221">Hugging Face</a><a href="https://linkedin.com/in/hatim-alanzi-128365251">LinkedIn</a><a href="https://github.com/Hatim2221">GitHub</a></p>
+      <p className="links"><a href="https://huggingface.co/Hatim2221">Hugging Face</a><a href="https://linkedin.com/in/hatim-alanzi-128365251">LinkedIn</a><a href="https://github.com/Hatim2004">GitHub</a></p>
       <section className="chat">
 
       <h2>{s.title}</h2>
