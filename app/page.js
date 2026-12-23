@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 const t = {
   en: {
     other: 'العربية', name: 'Hatim Alanzi',
-    intro: 'AI engineer in Riyadh who builds solutions with language models.',
+    intro: 'AI engineer who builds solutions with language models.',
     title: 'Ask my CV', ask: 'Ask', hint: 'Ask about skills or projects',
     wait: 'Searching the CV…', fail: 'Connection failed. Check your network and try again.',
     examples: ['Who is Hatim?', 'What are his skills?', 'What are his main projects?', 'How can I contact him?'],
