@@ -1,4 +1,3 @@
-// Edit this file to update what the bot knows. No phone number on purpose.
 export const chunks = [
 `Profile: Hatim Saqer Alanzi, AI/ML Engineer in Riyadh, Saudi Arabia, open to relocating. Computer Science graduate specializing in large language models. Seeking an entry-level AI/ML Engineer role building and deploying language models.`,
 `Contact: email sqrhatm064@gmail.com, linkedin.com/in/hatim-alanzi-128365251, huggingface.co/Hatim2221`,
@@ -13,5 +12,19 @@ export const chunks = [
 `Experience: Full Stack Development Trainee (field training) at Berry, Saudi Arabia, on-site, June to August 2025. Built an online bookstore web app in React with catalog browsing and reusable components.`,
 `Education: BSc in Computer Science, Northern Border University, Arar. GPA 4.03 out of 5.00.`,
 `Training and certifications: Tasar'u GPU Engineering Bootcamp, Tuwaiq Academy, 9 weeks, June to August 2026. NVIDIA Building Transformer-Based NLP Applications (August 2026). Fast and Efficient LLM Inference with vLLM (Red Hat / DeepLearning.AI). Building Code Agents with smolagents (Hugging Face / DeepLearning.AI).`,
-`Languages: Arabic (native), English (professional).`
+`Languages: Arabic (native), English (professional).`,
+`نبذة: حاتم صقر العنزي (Hatim Saqer Alanzi)، مهندس ذكاء اصطناعي وتعلم آلة في الرياض، ومستعد للانتقال. خريج علوم حاسب متخصص في النماذج اللغوية الكبيرة. يبحث عن وظيفة مبتدئة كمهندس AI/ML في بناء النماذج اللغوية ونشرها.`,
+`التواصل: البريد الإلكتروني sqrhatm064@gmail.com، لينكدإن linkedin.com/in/hatim-alanzi-128365251، وHugging Face على huggingface.co/Hatim2221`,
+`مهارات النماذج اللغوية: معمارية Transformer، التدريب المسبق من الصفر، الضبط الدقيق (SFT وLoRA وQLoRA وDPO)، نماذج الرؤية واللغة، معالجة اللغة العربية، إعداد البيانات وتنظيفها. التقييم: lm-eval-harness وMMLU وArabic-MMLU.`,
+`لغات البرمجة والأطر: Python وPyTorch وHugging Face (Transformers وsmolagents) وJavaScript وReact.`,
+`التدريب الموزع والاستدلال: PyTorch DDP وFSDP، التوازي على مستوى الموترات وخطوط المعالجة (Tensor وPipeline Parallelism)، ضبط NCCL، وvLLM وTensorRT-LLM وTriton Inference Server، والتكميم (FP8 وFP4 وINT4).`,
+`البنية التحتية لمعالجات الرسوميات: CUDA، تحسين الأنوية (kernels)، Nsight، معالجات NVIDIA A100 وH200 وBlackwell، وSlurm وKubernetes وGPU Operator وNVLink وNVSwitch وInfiniBand وRoCE.`,
+`مشروع arabic-nanogptv2: صمم ودرّب ونشر نموذجًا لغويًا عربيًا من الصفر على نمط GPT بحجم 35 مليون معامل باستخدام PyTorch وعلى بيانات أعدها بنفسه. huggingface.co/Hatim2221/arabic-nanogptv2`,
+`مشروع arabic-wikipedia-clean: بنى ونشر نسخة منظفة من ويكيبيديا العربية استُخدمت لتدريب arabic-nanogptv2. huggingface.co/datasets/Hatim2221/arabic-wikipedia-clean`,
+`مشروع Fikr-7B-Reasoning: ضبط نموذجًا لغويًا بحجم 7 مليارات معامل لتحسين قدرته على الاستنتاج، ونشره. huggingface.co/Hatim2221/Fikr-7B-Reasoning`,
+`مشروع Mubsir-Qwen2.5-7B-VL-v2: ضبط نموذج الرؤية واللغة Qwen2.5-7B ونشره. huggingface.co/Hatim2221/Mubsir-Qwen2.5-7B-VL-v2`,
+`الخبرة: متدرب تطوير ويب متكامل (تدريب ميداني) في شركة Berry بالسعودية، حضوريًا، من يونيو إلى أغسطس 2025. بنى تطبيق متجر كتب إلكتروني باستخدام React يتضمن تصفح الكتب ومكونات قابلة لإعادة الاستخدام.`,
+`التعليم: بكالوريوس علوم الحاسب من جامعة الحدود الشمالية في عرعر، بمعدل 4.03 من 5.00.`,
+`الدورات والشهادات: معسكر تسارع (Tasar'u) لهندسة معالجات الرسوميات في أكاديمية طويق، 9 أسابيع من يونيو إلى أغسطس 2026. شهادة NVIDIA في بناء تطبيقات معالجة اللغة بنماذج Transformer (أغسطس 2026). دورة الاستدلال السريع والفعال باستخدام vLLM (من Red Hat وDeepLearning.AI). دورة بناء وكلاء البرمجة باستخدام smolagents (من Hugging Face وDeepLearning.AI).`,
+`اللغات: العربية (اللغة الأم)، الإنجليزية (مستوى مهني).`
 ];

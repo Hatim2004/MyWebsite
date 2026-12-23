@@ -44,7 +44,7 @@ export async function POST(req) {
     const context = index
       .map((c) => ({ text: c.text, score: cosine(q, c.v) }))
       .sort((a, b) => b.score - a.score)
-      .slice(0, 5)
+      .slice(0, 10)
       .map((c) => c.text);
     const body = {
       systemInstruction: part(
